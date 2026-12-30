@@ -3,9 +3,21 @@
 A KDE Plasma 6 weather widget with an animated sky, hourly and 7-day forecast, and city search.
 
 ## Install
-    kpackagetool6 -t Plasma/Applet -i package        # -u to upgrade
+    git clone https://github.com/frondel/Skypane-Weather.git
+    cd Skypane-Weather
+    kpackagetool6 -t Plasma/Applet -i package
+
 Then add "Skypane Weather" to a panel or the desktop, click it and choose your city.
 
+## Update a source install
+From the `Skypane-Weather` folder:
+
+    git pull
+    kpackagetool6 -t Plasma/Applet -u package
+
+Then log out and back in to load the new version.
+
+## Notes
 - Units and 12/24-hour clock follow your system region; right-click to switch °C/°F.
 - Uses the Inter font if installed.
 - Search by city name. Some postal codes are missing from the search service.
