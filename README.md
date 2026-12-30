@@ -2,6 +2,8 @@
 
 A KDE Plasma 6 weather widget with an animated sky, hourly and 7-day forecast, and city search.
 
+Also on the [KDE Store](https://store.kde.org/p/2385780), where you can download it, rate it and leave comments.
+
 ## Install
     git clone https://github.com/frondel/Skypane-Weather.git
     cd Skypane-Weather
