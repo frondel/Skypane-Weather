@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.skypane.weather",
+    "Name": "Skypane Weather",
+    "Description": "Weather with an animated sky, hourly and 7-day forecast. Data by Open-Meteo.com",
+    "Icon": "weather-few-clouds",
+    "Category": "Environment and Weather",
+    "Version": "1.0",
+    "License": "GPL-2.0-or-later",
+    "Authors": [
+      {
+        "Name": "frondel"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
